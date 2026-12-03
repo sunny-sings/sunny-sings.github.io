@@ -170,7 +170,7 @@ addEventListener('load', () => { if (document.body.className) scrollTo(0, 0) }) 
   try { SITE = await getJson('site.json') } catch { SITE = {} }
   SITE.tiktok ||= 'https://www.tiktok.com/@sun_singer'
   SITE.live ||= SITE.tiktok + '/live'
-  SITE.coinsNext ||= 200
+  SITE.coinsNext ||= 199
   renderLinks()
   if (SITE.home) $('#home').href = SITE.home
   renderRepair(await getJson('repair.json').catch(() => null))
